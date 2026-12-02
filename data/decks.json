@@ -18,5 +18,10 @@
   {
     "fileName": "vocabeo_nolevel",
     "displayName": "vocabeo No Level"
+  },
+  {
+    "fileName": "b1_phrases",
+    "displayName": "B1 phrases",
+    "group": "B1 phrases"
   }
 ]

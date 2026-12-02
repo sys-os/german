@@ -1,0 +1,2397 @@
+{
+  "name": "B1 phrases",
+  "cardCount": 100,
+  "source": {
+    "title": "German B1 Verb Families & Collocations",
+    "format": "User-supplied Anki package",
+    "mediaCount": 0,
+    "rights": "No redistribution license was included with the package."
+  },
+  "cards": [
+    {
+      "id": "b1-phrase-1777661191131",
+      "question": "abhängen",
+      "answer": [
+        "to depend"
+      ],
+      "meaning": "to depend",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Abhängigkeit (Feminine, Pl.: die Abhängigkeiten) - dependence",
+          "Adjective: abhängig (Opposite: unabhängig) - dependent"
+        ],
+        "collocations": [
+          "abhängen von + Dativ (to depend on)",
+          "abhängig sein von + Dativ (to be dependent on)"
+        ],
+        "examples": [
+          "Es hängt vom Wetter ab. (It depends on the weather.)",
+          "Die Abhängigkeit von Öl ist ein Problem. (The dependence on oil is a problem.)"
+        ]
+      },
+      "sourceOrder": 0
+    },
+    {
+      "id": "b1-phrase-1777661191132",
+      "question": "achten",
+      "answer": [
+        "to pay attention",
+        "to respect"
+      ],
+      "meaning": "to pay attention, to respect",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Achtung (Feminine, Pl.: -) - respect"
+        ],
+        "collocations": [
+          "achten auf + Akkusativ (to pay attention to)",
+          "Achtung geben auf + Akkusativ (to give attention to)"
+        ],
+        "examples": [
+          "Achten Sie auf die roten Ampeln! (Pay attention to the red lights!)",
+          "Er achtet sehr auf seine Gesundheit. (He pays great attention to his health.)"
+        ]
+      },
+      "sourceOrder": 1
+    },
+    {
+      "id": "b1-phrase-1777661191133",
+      "question": "ändern",
+      "answer": [
+        "to change",
+        "to alter"
+      ],
+      "meaning": "to change, to alter",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Änderung (Feminine, Pl.: die Änderungen) - change, alteration"
+        ],
+        "collocations": [
+          "etwas ändern an + Dativ (to change something about)",
+          "eine Änderung vornehmen (to make a change)"
+        ],
+        "examples": [
+          "Ich möchte meine Meinung ändern. (I want to change my opinion.)",
+          "Es gab keine Änderungen am Plan. (There were no changes to the plan.)"
+        ]
+      },
+      "sourceOrder": 2
+    },
+    {
+      "id": "b1-phrase-1777661191134",
+      "question": "anfangen",
+      "answer": [
+        "to begin",
+        "to start"
+      ],
+      "meaning": "to begin, to start",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Anfang (Masculine, Pl.: die Anfänge) - beginning, start"
+        ],
+        "collocations": [
+          "anfangen mit + Dativ (to start with)",
+          "von vorne anfangen (to start from scratch)"
+        ],
+        "examples": [
+          "Wann fängt der Film an? (When does the movie start?)",
+          "Am Anfang war ich unsicher. (At first I was unsure.)"
+        ]
+      },
+      "sourceOrder": 3
+    },
+    {
+      "id": "b1-phrase-1777661191135",
+      "question": "sich ängstigen",
+      "answer": [
+        "to be afraid",
+        "to fear"
+      ],
+      "meaning": "to be afraid, to fear",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Angst (Feminine, Pl.: die Ängste) - fear, anxiety",
+          "Adjective: ängstlich - anxious, fearful"
+        ],
+        "collocations": [
+          "sich ängstigen vor + Dativ (to be afraid of)",
+          "Angst haben vor + Dativ (to have fear of)"
+        ],
+        "examples": [
+          "Ich ängstige mich vor Spinnen. (I am afraid of spiders.)",
+          "Die Kinder hatten große Angst im Dunkeln. (The children were very afraid in the dark.)"
+        ]
+      },
+      "sourceOrder": 4
+    },
+    {
+      "id": "b1-phrase-1777661191136",
+      "question": "ankommen",
+      "answer": [
+        "to arrive"
+      ],
+      "meaning": "to arrive",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Ankunft (Feminine, Pl.: die Ankünfte) - arrival"
+        ],
+        "collocations": [
+          "ankommen auf + Akkusativ (to depend on / to matter)",
+          "um ... Uhr ankommen (to arrive at ... o'clock)"
+        ],
+        "examples": [
+          "Der Zug kommt um 8 Uhr an. (The train arrives at 8 o'clock.)",
+          "Es kommt darauf an, ob er Zeit hat. (It depends on whether he has time.)"
+        ]
+      },
+      "sourceOrder": 5
+    },
+    {
+      "id": "b1-phrase-1777661191137",
+      "question": "anpassen",
+      "answer": [
+        "to adapt",
+        "to adjust"
+      ],
+      "meaning": "to adapt, to adjust",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Anpassung (Feminine, Pl.: die Anpassungen) - adaptation, adjustment",
+          "Adjective: angepasst an + Akkusativ - adapted to"
+        ],
+        "collocations": [
+          "sich anpassen an + Akkusativ (to adapt oneself to)",
+          "etwas anpassen an + Akkusativ (to adjust something to)"
+        ],
+        "examples": [
+          "Wir müssen uns an die neuen Regeln anpassen. (We must adapt to the new rules.)",
+          "Die Software ist an verschiedene Systeme angepasst. (The software is adapted to various systems.)"
+        ]
+      },
+      "sourceOrder": 6
+    },
+    {
+      "id": "b1-phrase-1777661191138",
+      "question": "antworten",
+      "answer": [
+        "to answer",
+        "to reply"
+      ],
+      "meaning": "to answer, to reply",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Antwort (Feminine, Pl.: die Antworten) - answer, response"
+        ],
+        "collocations": [
+          "antworten auf + Akkusativ (to answer)",
+          "eine Frage beantworten (to answer a question)"
+        ],
+        "examples": [
+          "Kannst du mir bitte antworten? (Can you please answer me?)",
+          "Seine Antwort war sehr klar. (His answer was very clear.)"
+        ]
+      },
+      "sourceOrder": 7
+    },
+    {
+      "id": "b1-phrase-1777661191139",
+      "question": "sich ärgern",
+      "answer": [
+        "to get annoyed",
+        "to be upset"
+      ],
+      "meaning": "to get annoyed, to be upset",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Ärger (Masculine, Pl.: die Ärgernisse) - annoyance, anger",
+          "Adjective: ärgerlich - annoying, frustrating"
+        ],
+        "collocations": [
+          "sich ärgern über + Akkusativ (to be annoyed about)",
+          "Ärger haben mit + Dativ (to have trouble with)"
+        ],
+        "examples": [
+          "Ich habe mich über den Fehler geärgert. (I was annoyed about the mistake.)",
+          "Das war ein ärgerlicher Vorfall. (That was an annoying incident.)"
+        ]
+      },
+      "sourceOrder": 8
+    },
+    {
+      "id": "b1-phrase-1777661191140",
+      "question": "aufhören",
+      "answer": [
+        "to stop",
+        "to cease"
+      ],
+      "meaning": "to stop, to cease",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Aufhören (Neuter, Pl.: -) - stopping"
+        ],
+        "collocations": [
+          "aufhören mit + Dativ (to stop doing something)",
+          "aufhören zu + Infinitiv (to stop to do something)"
+        ],
+        "examples": [
+          "Hör bitte auf zu rauchen! (Please stop smoking!)",
+          "Der Regen hat endlich aufgehört. (The rain finally stopped.)"
+        ]
+      },
+      "sourceOrder": 9
+    },
+    {
+      "id": "b1-phrase-1777661191141",
+      "question": "aufpassen",
+      "answer": [
+        "to pay attention",
+        "to watch out"
+      ],
+      "meaning": "to pay attention, to watch out",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Aufsicht (Feminine, Pl.: die Aufsichten) - supervision"
+        ],
+        "collocations": [
+          "aufpassen auf + Akkusativ (to watch out for / take care of)",
+          "gut aufpassen! (pay close attention!)"
+        ],
+        "examples": [
+          "Pass bitte auf die Kinder auf! (Please keep an eye on the children!)",
+          "In der Schule musst du gut aufpassen. (In school you must pay close attention.)"
+        ]
+      },
+      "sourceOrder": 10
+    },
+    {
+      "id": "b1-phrase-1777661191142",
+      "question": "sich aufregen",
+      "answer": [
+        "to get excited",
+        "to get upset"
+      ],
+      "meaning": "to get excited, to get upset",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Aufregung (Feminine, Pl.: -) - excitement, agitation",
+          "Adjective: aufgeregt über + Akkusativ - excited about / upset about"
+        ],
+        "collocations": [
+          "sich aufregen über + Akkusativ (to get upset about)",
+          "sich aufregen wegen + Genitiv/Dativ (to get upset because of)"
+        ],
+        "examples": [
+          "Reg dich nicht so auf! (Don't get so worked up!)",
+          "Die Kinder waren sehr aufgeregt über das Geschenk. (The children were very excited about the gift.)"
+        ]
+      },
+      "sourceOrder": 11
+    },
+    {
+      "id": "b1-phrase-1777661191143",
+      "question": "ausdrücken",
+      "answer": [
+        "to express"
+      ],
+      "meaning": "to express",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Ausdruck (Masculine, Pl.: die Ausdrücke) - expression"
+        ],
+        "collocations": [
+          "sich ausdrücken mit + Dativ (to express oneself with)",
+          "etwas zum Ausdruck bringen (to express something)"
+        ],
+        "examples": [
+          "Er kann sich nicht richtig ausdrücken. (He cannot express himself properly.)",
+          "Das Wort hat viele verschiedene Ausdrücke. (The word has many different expressions.)"
+        ]
+      },
+      "sourceOrder": 12
+    },
+    {
+      "id": "b1-phrase-1777661191144",
+      "question": "sich austauschen",
+      "answer": [
+        "to exchange",
+        "to discuss"
+      ],
+      "meaning": "to exchange, to discuss",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Austausch (Masculine, Pl.: die Austausche) - exchange"
+        ],
+        "collocations": [
+          "sich austauschen mit + Dativ / über + Akkusativ (to exchange with / about)",
+          "einen Austausch haben (to have an exchange)"
+        ],
+        "examples": [
+          "Wir haben uns über das Projekt ausgetauscht. (We exchanged ideas about the project.)",
+          "Der kulturelle Austausch war sehr bereichernd. (The cultural exchange was very enriching.)"
+        ]
+      },
+      "sourceOrder": 13
+    },
+    {
+      "id": "b1-phrase-1777661191145",
+      "question": "sich bedanken",
+      "answer": [
+        "to thank",
+        "to express gratitude"
+      ],
+      "meaning": "to thank, to express gratitude",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Dank (Masculine, Pl.: -) / die Bitte (Feminine, Pl.: die Bitten) - thanks / request",
+          "Adjective: dankbar für + Akkusativ - grateful for"
+        ],
+        "collocations": [
+          "sich bedanken bei + Dativ / für + Akkusativ (to thank someone for something)",
+          "seinen Dank aussprechen (to express one's thanks)"
+        ],
+        "examples": [
+          "Ich danke dir für deine Hilfe. (I thank you for your help.)",
+          "Er bedankte sich bei allen Gästen. (He thanked all the guests.)"
+        ]
+      },
+      "sourceOrder": 14
+    },
+    {
+      "id": "b1-phrase-1777661191146",
+      "question": "sich begeistern",
+      "answer": [
+        "to be enthusiastic about"
+      ],
+      "meaning": "to be enthusiastic about",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Begeisterung (Feminine, Pl.: -) - enthusiasm",
+          "Adjective: begeistert für + Akkusativ - enthusiastic for/about"
+        ],
+        "collocations": [
+          "sich begeistern für + Akkusativ (to be enthusiastic about)",
+          "Begeisterung zeigen für + Akkusativ (to show enthusiasm for)"
+        ],
+        "examples": [
+          "Ich habe mich sofort für das Projekt begeistert. (I immediately became enthusiastic about the project.)",
+          "Seine Begeisterung für Musik ist ansteckend. (His enthusiasm for music is contagious.)"
+        ]
+      },
+      "sourceOrder": 15
+    },
+    {
+      "id": "b1-phrase-1777661191147",
+      "question": "beitragen",
+      "answer": [
+        "to contribute"
+      ],
+      "meaning": "to contribute",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Beitrag (Masculine, Pl.: die Beiträge) - contribution"
+        ],
+        "collocations": [
+          "beitragen zu + Dativ (to contribute to)",
+          "einen Beitrag leisten (to make a contribution)"
+        ],
+        "examples": [
+          "Jeder sollte zum Erfolg beitragen. (Everyone should contribute to success.)",
+          "Sein Beitrag zur Diskussion war wertvoll. (His contribution to the discussion was valuable.)"
+        ]
+      },
+      "sourceOrder": 16
+    },
+    {
+      "id": "b1-phrase-1777661191148",
+      "question": "berichten",
+      "answer": [
+        "to report",
+        "to tell"
+      ],
+      "meaning": "to report, to tell",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Bericht (Masculine, Pl.: die Berichte) - report"
+        ],
+        "collocations": [
+          "berichten über + Akkusativ / von + Dativ (to report about)",
+          "einen Bericht erstatten (to submit a report)"
+        ],
+        "examples": [
+          "Die Zeitung berichtet über den Unfall. (The newspaper reports on the accident.)",
+          "Er berichtete von seinen Reiseerlebnissen. (He reported on his travel experiences.)"
+        ]
+      },
+      "sourceOrder": 17
+    },
+    {
+      "id": "b1-phrase-1777661191149",
+      "question": "sich beschäftigen",
+      "answer": [
+        "to occupy oneself",
+        "to deal with"
+      ],
+      "meaning": "to occupy oneself, to deal with",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Beschäftigung (Feminine, Pl.: die Beschäftigungen) - occupation, employment",
+          "Adjective: beschäftigt mit + Dativ - occupied with / busy with"
+        ],
+        "collocations": [
+          "sich beschäftigen mit + Dativ (to deal with / to occupy oneself with)",
+          "jemanden beschäftigen (to employ someone)"
+        ],
+        "examples": [
+          "Ich beschäftige mich gerade mit Deutsch. (I am currently dealing with German.)",
+          "Die Firma beschäftigt über 500 Mitarbeiter. (The company employs over 500 employees.)"
+        ]
+      },
+      "sourceOrder": 18
+    },
+    {
+      "id": "b1-phrase-1777661191150",
+      "question": "sich beschweren",
+      "answer": [
+        "to complain"
+      ],
+      "meaning": "to complain",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Beschwerde (Feminine, Pl.: die Beschwerden) - complaint"
+        ],
+        "collocations": [
+          "sich beschweren über + Akkusativ / bei + Dativ (to complain about / to someone)",
+          "eine Beschwerde einreichen (to file a complaint)"
+        ],
+        "examples": [
+          "Er hat sich beim Manager beschwert. (He complained to the manager.)",
+          "Die Kunden beschwerten sich über den Service. (The customers complained about the service.)"
+        ]
+      },
+      "sourceOrder": 19
+    },
+    {
+      "id": "b1-phrase-1777661191151",
+      "question": "bestehen aus",
+      "answer": [
+        "to consist of",
+        "to pass"
+      ],
+      "meaning": "to consist of, to pass",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Bestehensprüfung (Feminine, Pl.: -) - passing exam"
+        ],
+        "collocations": [
+          "bestehen aus + Dativ (to consist of)",
+          "eine Prüfung bestehen (to pass an exam)"
+        ],
+        "examples": [
+          "Das Team besteht aus fünf Mitgliedern. (The team consists of five members.)",
+          "Er hat die Prüfung mit Bravour bestanden. (He passed the exam with flying colors.)"
+        ]
+      },
+      "sourceOrder": 20
+    },
+    {
+      "id": "b1-phrase-1777661191152",
+      "question": "sich bewerben",
+      "answer": [
+        "to apply",
+        "to seek employment"
+      ],
+      "meaning": "to apply, to seek employment",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Bewerbung (Feminine, Pl.: die Bewerbungen) - application"
+        ],
+        "collocations": [
+          "sich bewerben um + Akkusativ / bei + Dativ (to apply for / at)",
+          "eine Bewerbung schreiben (to write an application)"
+        ],
+        "examples": [
+          "Ich habe mich auf die Stelle beworben. (I applied for the position.)",
+          "Seine Bewerbung wurde angenommen. (His application was accepted.)"
+        ]
+      },
+      "sourceOrder": 21
+    },
+    {
+      "id": "b1-phrase-1777661191153",
+      "question": "sich beziehen",
+      "answer": [
+        "to refer",
+        "to relate"
+      ],
+      "meaning": "to refer, to relate",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Bezug (Masculine, Pl.: die Bezüge) - reference, connection"
+        ],
+        "collocations": [
+          "sich beziehen auf + Akkusativ (to refer to)",
+          "in Bezug stehen mit + Dativ (to be related to)"
+        ],
+        "examples": [
+          "Dieser Satz bezieht sich auf das vorherige Kapitel. (This sentence refers to the previous chapter.)",
+          "Der Bericht steht in keinem Bezug zur Realität. (The report has no connection to reality.)"
+        ]
+      },
+      "sourceOrder": 22
+    },
+    {
+      "id": "b1-phrase-1777661191154",
+      "question": "bitten",
+      "answer": [
+        "to ask",
+        "to request"
+      ],
+      "meaning": "to ask, to request",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Bitte (Feminine, Pl.: die Bitten) - request, plea"
+        ],
+        "collocations": [
+          "jemanden bitten um + Akkusativ (to ask someone for)",
+          "mit der Bitte um + Akkusativ (with the request for)"
+        ],
+        "examples": [
+          "Ich bitte Sie um Geduld. (I ask you for patience.)",
+          "Er bat sie um Hilfe. (He asked her for help.)"
+        ]
+      },
+      "sourceOrder": 23
+    },
+    {
+      "id": "b1-phrase-1777661191155",
+      "question": "danken",
+      "answer": [
+        "to thank"
+      ],
+      "meaning": "to thank",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Dank (Masculine, Pl.: -) - thanks, gratitude",
+          "Adjective: dankbar für + Akkusativ - grateful for"
+        ],
+        "collocations": [
+          "jemandem danken für + Akkusativ (to thank someone for)",
+          "seinen Dank aussprechen (to express one's thanks)"
+        ],
+        "examples": [
+          "Ich danke dir von Herzen. (I thank you from the bottom of my heart.)",
+          "Wir sind sehr dankbar für deine Unterstützung. (We are very grateful for your support.)"
+        ]
+      },
+      "sourceOrder": 24
+    },
+    {
+      "id": "b1-phrase-1777661191156",
+      "question": "denken",
+      "answer": [
+        "to think"
+      ],
+      "meaning": "to think",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Gedanke (Masculine, Pl.: die Gedanken) - thought"
+        ],
+        "collocations": [
+          "denken an + Akkusativ (to think of)",
+          "nachdenken über + Akkusativ (to reflect on)"
+        ],
+        "examples": [
+          "Ich denke oft an meine Kindheit. (I often think about my childhood.)",
+          "Das ist ein interessanter Gedanke. (That is an interesting thought.)"
+        ]
+      },
+      "sourceOrder": 25
+    },
+    {
+      "id": "b1-phrase-1777661191157",
+      "question": "diskutieren",
+      "answer": [
+        "to discuss"
+      ],
+      "meaning": "to discuss",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Diskussion (Feminine, Pl.: die Diskussionen) - discussion"
+        ],
+        "collocations": [
+          "diskutieren über + Akkusativ / mit + Dativ (to discuss about / with)",
+          "eine Diskussion führen (to have a discussion)"
+        ],
+        "examples": [
+          "Wir haben lange über das Thema diskutiert. (We discussed the topic for a long time.)",
+          "Die Diskussion war sehr lebhaft. (The discussion was very lively.)"
+        ]
+      },
+      "sourceOrder": 26
+    },
+    {
+      "id": "b1-phrase-1777661191158",
+      "question": "sich eignen",
+      "answer": [
+        "to be suitable",
+        "to fit"
+      ],
+      "meaning": "to be suitable, to fit",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Eignung (Feminine, Pl.: -) - suitability",
+          "Adjective: geeignet für + Akkusativ / zu + Dativ - suitable for"
+        ],
+        "collocations": [
+          "sich eignen für + Akkusativ (to be suitable for)",
+          "gut geeignet sein für + Akkusativ (to be well suited for)"
+        ],
+        "examples": [
+          "Dieses Werkzeug eignet sich perfekt dafür. (This tool is perfect for it.)",
+          "Er ist nicht für diese Aufgabe geeignet. (He is not suitable for this task.)"
+        ]
+      },
+      "sourceOrder": 27
+    },
+    {
+      "id": "b1-phrase-1777661191159",
+      "question": "eingehen auf",
+      "answer": [
+        "to go into detail",
+        "to enter"
+      ],
+      "meaning": "to go into detail, to enter",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Eingang (Masculine, Pl.: die Eingänge) - entrance"
+        ],
+        "collocations": [
+          "eingehen auf + Akkusativ (to address / to go into)",
+          "auf etwas nicht eingehen (not to address something)"
+        ],
+        "examples": [
+          "Der Professor ging ausführlich auf das Thema ein. (The professor went into the topic in detail.)",
+          "Er wollte nicht auf die Frage eingehen. (He did not want to address the question.)"
+        ]
+      },
+      "sourceOrder": 28
+    },
+    {
+      "id": "b1-phrase-1777661191160",
+      "question": "einladen",
+      "answer": [
+        "to invite"
+      ],
+      "meaning": "to invite",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Einladung (Feminine, Pl.: die Einladungen) - invitation"
+        ],
+        "collocations": [
+          "jemanden einladen zu + Dativ (to invite someone to)",
+          "eine Einladung aussprechen/erhalten (to extend/receive an invitation)"
+        ],
+        "examples": [
+          "Ich lade dich zum Abendessen ein. (I invite you to dinner.)",
+          "Wir haben eine Einladung zur Hochzeit erhalten. (We received an invitation to the wedding.)"
+        ]
+      },
+      "sourceOrder": 29
+    },
+    {
+      "id": "b1-phrase-1777661191161",
+      "question": "sich engagieren",
+      "answer": [
+        "to engage",
+        "to commit oneself"
+      ],
+      "meaning": "to engage, to commit oneself",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Engagement (Neuter, Pl.: die Engagements) - engagement, commitment",
+          "Adjective: engagiert für + Akkusativ - committed for/to"
+        ],
+        "collocations": [
+          "sich engagieren für + Akkusativ (to commit oneself to)",
+          "mit Engagement arbeiten (to work with dedication)"
+        ],
+        "examples": [
+          "Er engagiert sich für soziale Gerechtigkeit. (He is committed to social justice.)",
+          "Ihr Engagement war beeindruckend. (Her commitment was impressive.)"
+        ]
+      },
+      "sourceOrder": 30
+    },
+    {
+      "id": "b1-phrase-1777661191162",
+      "question": "sich entscheiden",
+      "answer": [
+        "to decide"
+      ],
+      "meaning": "to decide",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Entscheidung (Feminine, Pl.: die Entscheidungen) - decision"
+        ],
+        "collocations": [
+          "sich entscheiden für + Akkusativ / gegen + Akkusativ (to decide for/against)",
+          "eine Entscheidung treffen (to make a decision)"
+        ],
+        "examples": [
+          "Ich habe mich für das rote Auto entschieden. (I decided on the red car.)",
+          "Die Entscheidung fiel ihm schwer. (The decision was hard for him to make.)"
+        ]
+      },
+      "sourceOrder": 31
+    },
+    {
+      "id": "b1-phrase-1777661191163",
+      "question": "sich entschließen",
+      "answer": [
+        "to resolve",
+        "to determine"
+      ],
+      "meaning": "to resolve, to determine",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Entschluss (Masculine, Pl.: die Entschlüsse) / die Entschlossenheit (Feminine, Pl.: -) - resolution / determination",
+          "Adjective: entschlossen zu + Dativ - determined to"
+        ],
+        "collocations": [
+          "sich entschließen zu + Dativ (to resolve to)",
+          "einen Entschluss fassen (to make up one's mind)"
+        ],
+        "examples": [
+          "Er hat sich entschlossen, nach Berlin zu ziehen. (He resolved to move to Berlin.)",
+          "Mit großer Entschlossenheit verfolgte er sein Ziel. (With great determination he pursued his goal.)"
+        ]
+      },
+      "sourceOrder": 32
+    },
+    {
+      "id": "b1-phrase-1777661191164",
+      "question": "sich entschuldigen",
+      "answer": [
+        "to apologize"
+      ],
+      "meaning": "to apologize",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Entschuldigung (Feminine, Pl.: die Entschuldigungen) - apology"
+        ],
+        "collocations": [
+          "sich entschuldigen bei + Dativ / für + Akkusativ (to apologize to someone for something)",
+          "um Entschuldigung bitten (to ask for forgiveness)"
+        ],
+        "examples": [
+          "Ich möchte mich bei dir entschuldigen. (I would like to apologize to you.)",
+          "Er hat sich für sein Verhalten entschuldigt. (He apologized for his behavior.)"
+        ]
+      },
+      "sourceOrder": 33
+    },
+    {
+      "id": "b1-phrase-1777661191165",
+      "question": "sich erholen",
+      "answer": [
+        "to recover",
+        "to relax"
+      ],
+      "meaning": "to recover, to relax",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Erholung (Feminine, Pl.: -) - recovery, relaxation",
+          "Adjective: erholt von + Dativ - recovered from"
+        ],
+        "collocations": [
+          "sich erholen von + Dativ (to recover from)",
+          "sich auf dem Land erholen (to relax in the countryside)"
+        ],
+        "examples": [
+          "Ich muss mich nach der Krankheit erholen. (I need to recover after the illness.)",
+          "Wir haben uns im Urlaub gut erholt. (We recovered well on vacation.)"
+        ]
+      },
+      "sourceOrder": 34
+    },
+    {
+      "id": "b1-phrase-1777661191166",
+      "question": "sich erinnern",
+      "answer": [
+        "to remember"
+      ],
+      "meaning": "to remember",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Erinnerung (Feminine, Pl.: die Erinnerungen) - memory, recollection"
+        ],
+        "collocations": [
+          "sich erinnern an + Akkusativ (to remember)",
+          "sich gut/schlecht erinnern können (to be able to remember well/poorly)"
+        ],
+        "examples": [
+          "Ich erinnere mich an unsere schöne Reise. (I remember our beautiful trip.)",
+          "Diese alte Musik weckt viele Erinnerungen. (This old music brings back many memories.)"
+        ]
+      },
+      "sourceOrder": 35
+    },
+    {
+      "id": "b1-phrase-1777661191167",
+      "question": "sich erkundigen",
+      "answer": [
+        "to inquire",
+        "to ask about"
+      ],
+      "meaning": "to inquire, to ask about",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Erkundigung (Feminine, Pl.: die Erkundigungen) - inquiry"
+        ],
+        "collocations": [
+          "sich erkundigen bei + Dativ / nach + Dativ (to inquire with someone / about something)",
+          "Erkundigungen einholen (to gather information)"
+        ],
+        "examples": [
+          "Ich habe mich beim Arzt nach dem Termin erkundigt. (I inquired at the doctor's office about the appointment.)",
+          "Er holte Erkundigungen über den Zug ein. (He gathered information about the train.)"
+        ]
+      },
+      "sourceOrder": 36
+    },
+    {
+      "id": "b1-phrase-1777661191168",
+      "question": "erwarten",
+      "answer": [
+        "to expect"
+      ],
+      "meaning": "to expect",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Erwartung (Feminine, Pl.: die Erwartungen) - expectation"
+        ],
+        "collocations": [
+          "etwas von + Dativ erwarten (to expect something from someone)",
+          "hohe Erwartungen haben (to have high expectations)"
+        ],
+        "examples": [
+          "Wir erwarten dich morgen Abend. (We expect you tomorrow evening.)",
+          "Die Erwartungen waren sehr hoch. (The expectations were very high.)"
+        ]
+      },
+      "sourceOrder": 37
+    },
+    {
+      "id": "b1-phrase-1777661191169",
+      "question": "erzählen",
+      "answer": [
+        "to tell",
+        "to narrate"
+      ],
+      "meaning": "to tell, to narrate",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Erzählung (Feminine, Pl.: die Erzählungen) - story, narration"
+        ],
+        "collocations": [
+          "jemandem etwas erzählen von + Dativ (to tell someone something about)",
+          "eine Geschichte erzählen (to tell a story)"
+        ],
+        "examples": [
+          "Kannst du mir deine Reiseerlebnisse erzählen? (Can you tell me about your travel experiences?)",
+          "Die Erzählung war sehr spannend. (The story was very exciting.)"
+        ]
+      },
+      "sourceOrder": 38
+    },
+    {
+      "id": "b1-phrase-1777661191170",
+      "question": "fragen",
+      "answer": [
+        "to ask"
+      ],
+      "meaning": "to ask",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Frage (Feminine, Pl.: die Fragen) - question"
+        ],
+        "collocations": [
+          "jemanden nach + Dativ fragen (to ask someone about)",
+          "eine Frage stellen (to ask a question)"
+        ],
+        "examples": [
+          "Ich habe ihn nach dem Weg gefragt. (I asked him for directions.)",
+          "Das ist eine schwierige Frage. (That is a difficult question.)"
+        ]
+      },
+      "sourceOrder": 39
+    },
+    {
+      "id": "b1-phrase-1777661191171",
+      "question": "sich freuen",
+      "answer": [
+        "to be happy",
+        "to look forward to"
+      ],
+      "meaning": "to be happy, to look forward to",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Freude (Feminine, Pl.: die Freuden) - joy, happiness",
+          "Adjective: erfreut über + Akkusativ - pleased about"
+        ],
+        "collocations": [
+          "sich freuen auf + Akkusativ (to look forward to)",
+          "sich freuen über + Akkusativ (to be happy about)"
+        ],
+        "examples": [
+          "Ich freue mich auf den Urlaub. (I am looking forward to the vacation.)",
+          "Wir sind sehr erfreut über deine Nachricht. (We are very pleased about your message.)"
+        ]
+      },
+      "sourceOrder": 40
+    },
+    {
+      "id": "b1-phrase-1777661191172",
+      "question": "führen zu",
+      "answer": [
+        "to lead",
+        "to conduct"
+      ],
+      "meaning": "to lead, to conduct",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Führung (Feminine, Pl.: die Führungen) - leadership, tour"
+        ],
+        "collocations": [
+          "führen zu + Dativ (to lead to)",
+          "jemanden führen (to lead someone)"
+        ],
+        "examples": [
+          "Dieser Weg führt zum See. (This path leads to the lake.)",
+          "Die Verhandlungen führten zu einem Kompromiss. (The negotiations led to a compromise.)"
+        ]
+      },
+      "sourceOrder": 41
+    },
+    {
+      "id": "b1-phrase-1777661191173",
+      "question": "gehören zu",
+      "answer": [
+        "to belong"
+      ],
+      "meaning": "to belong",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Gehör (Masculine, Pl.: -) - hearing"
+        ],
+        "collocations": [
+          "gehören zu + Dativ (to belong to / be part of)",
+          "jemandem gehören (to belong to someone)"
+        ],
+        "examples": [
+          "Dieses Buch gehört mir. (This book belongs to me.)",
+          "Er gehört zu den besten Spielern. (He belongs among the best players.)"
+        ]
+      },
+      "sourceOrder": 42
+    },
+    {
+      "id": "b1-phrase-1777661191174",
+      "question": "sich gewöhnen",
+      "answer": [
+        "to get used to"
+      ],
+      "meaning": "to get used to",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Gewöhnung (Feminine, Pl.: -) - getting used to",
+          "Adjective: gewöhnt an + Akkusativ - accustomed to"
+        ],
+        "collocations": [
+          "sich gewöhnen an + Akkusativ (to get used to)",
+          "etwas ist mir gewohnt (something is familiar to me)"
+        ],
+        "examples": [
+          "Ich habe mich an das neue Klima gewöhnt. (I got used to the new climate.)",
+          "Er ist jetzt an den Lärm gewöhnt. (He is now accustomed to the noise.)"
+        ]
+      },
+      "sourceOrder": 43
+    },
+    {
+      "id": "b1-phrase-1777661191175",
+      "question": "glauben",
+      "answer": [
+        "to believe"
+      ],
+      "meaning": "to believe",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Glaube (Masculine, Pl.: die Glaubensrichtungen) - belief, faith"
+        ],
+        "collocations": [
+          "an + Akkusativ glauben (to believe in)",
+          "jemandem glauben (to believe someone)"
+        ],
+        "examples": [
+          "Ich glaube dir nicht. (I don't believe you.)",
+          "Er hat einen starken Glauben. (He has a strong faith.)"
+        ]
+      },
+      "sourceOrder": 44
+    },
+    {
+      "id": "b1-phrase-1777661191176",
+      "question": "gratulieren",
+      "answer": [
+        "to congratulate"
+      ],
+      "meaning": "to congratulate",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Gratulation (Feminine, Pl.: die Gratulationen) - congratulation"
+        ],
+        "collocations": [
+          "gratulieren zu + Dativ (to congratulate on)",
+          "jemandem gratulieren (to congratulate someone)"
+        ],
+        "examples": [
+          "Ich gratuliere dir zum Geburtstag! (I congratulate you on your birthday!)",
+          "Wir haben ihm zur Promotion gratuliert. (We congratulated him on his graduation.)"
+        ]
+      },
+      "sourceOrder": 45
+    },
+    {
+      "id": "b1-phrase-1777661191177",
+      "question": "halten an",
+      "answer": [
+        "to hold",
+        "to keep"
+      ],
+      "meaning": "to hold, to keep",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Halten (Neuter, Pl.: -) - holding"
+        ],
+        "collocations": [
+          "halten an + Akkusativ (to stick to / hold on to)",
+          "etwas am Leben halten (to keep something alive)"
+        ],
+        "examples": [
+          "Er hält an seiner Meinung fest. (He sticks to his opinion.)",
+          "Halten Sie bitte die Tür offen! (Please keep the door open!)"
+        ]
+      },
+      "sourceOrder": 46
+    },
+    {
+      "id": "b1-phrase-1777661191178",
+      "question": "(sich) halten für",
+      "answer": [
+        "to consider oneself as / to be considered"
+      ],
+      "meaning": "to consider oneself as / to be considered",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Halt (Masculine, Pl.: die Hälte) - support, hold"
+        ],
+        "collocations": [
+          "sich für + Akkusativ halten (to consider oneself)",
+          "etwas für + Akkusativ halten (to consider something as)"
+        ],
+        "examples": [
+          "Er hält sich für einen Experten. (He considers himself an expert.)",
+          "Ich halte das für eine gute Idee. (I consider that a good idea.)"
+        ]
+      },
+      "sourceOrder": 47
+    },
+    {
+      "id": "b1-phrase-1777661191179",
+      "question": "handeln von",
+      "answer": [
+        "to deal with",
+        "to be about"
+      ],
+      "meaning": "to deal with, to be about",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Handlung (Feminine, Pl.: die Handlungen) - action, plot"
+        ],
+        "collocations": [
+          "handeln von + Dativ (to be about / deal with)",
+          "etwas handelt sich um + Akkusativ (it is a matter of)"
+        ],
+        "examples": [
+          "Der Film handelt von einer großen Liebe. (The film is about great love.)",
+          "Es handelt sich um ein wichtiges Thema. (It is a matter of an important topic.)"
+        ]
+      },
+      "sourceOrder": 48
+    },
+    {
+      "id": "b1-phrase-1777661191180",
+      "question": "sich handeln um",
+      "answer": [
+        "it is a matter of"
+      ],
+      "meaning": "it is a matter of",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Handlung (Feminine, Pl.: die Handlungen) - action, plot"
+        ],
+        "collocations": [
+          "es handelt sich um + Akkusativ (it is a matter of)",
+          "worum handelt es sich? (what is it about?)"
+        ],
+        "examples": [
+          "Worum handelt es sich hier? (What is this about?)",
+          "Es handelt sich um einen Missverständnis. (It is a matter of a misunderstanding.)"
+        ]
+      },
+      "sourceOrder": 49
+    },
+    {
+      "id": "b1-phrase-1777661191181",
+      "question": "helfen",
+      "answer": [
+        "to help"
+      ],
+      "meaning": "to help",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Hilfe (Feminine, Pl.: -) - help, assistance",
+          "Adjective: behilflich bei + Dativ - helpful with"
+        ],
+        "collocations": [
+          "jemandem helfen (to help someone)",
+          "sich behilflich machen (to make oneself useful)"
+        ],
+        "examples": [
+          "Kannst du mir bitte helfen? (Can you please help me?)",
+          "Er war uns sehr behilflich bei der Arbeit. (He was very helpful to us with the work.)"
+        ]
+      },
+      "sourceOrder": 50
+    },
+    {
+      "id": "b1-phrase-1777661191182",
+      "question": "hinweisen",
+      "answer": [
+        "to point out",
+        "to indicate"
+      ],
+      "meaning": "to point out, to indicate",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Hinweis (Masculine, Pl.: die Hinweise) - hint, indication"
+        ],
+        "collocations": [
+          "hinweisen auf + Akkusativ (to point out)",
+          "einen Hinweis geben (to give a hint)"
+        ],
+        "examples": [
+          "Der Lehrer wies auf den Fehler hin. (The teacher pointed out the mistake.)",
+          "Können Sie mir einen Hinweis geben? (Can you give me a hint?)"
+        ]
+      },
+      "sourceOrder": 51
+    },
+    {
+      "id": "b1-phrase-1777661191183",
+      "question": "hoffen",
+      "answer": [
+        "to hope"
+      ],
+      "meaning": "to hope",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Hoffnung (Feminine, Pl.: die Hoffnungen) - hope"
+        ],
+        "collocations": [
+          "hoffen auf + Akkusativ (to hope for)",
+          "keine Hoffnung haben (to have no hope)"
+        ],
+        "examples": [
+          "Ich hoffe auf gutes Wetter morgen. (I am hoping for good weather tomorrow.)",
+          "Sie hat noch immer Hoffnung. (She still has hope.)"
+        ]
+      },
+      "sourceOrder": 52
+    },
+    {
+      "id": "b1-phrase-1777661191184",
+      "question": "sich informieren",
+      "answer": [
+        "to inform oneself",
+        "to get information"
+      ],
+      "meaning": "to inform oneself, to get information",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Information (Feminine, Pl.: die Informationen) - information",
+          "Adjective: informiert über + Akkusativ / bei + Dativ - informed about"
+        ],
+        "collocations": [
+          "sich informieren über + Akkusativ / bei + Dativ (to inform oneself about / with)",
+          "gut informiert sein (to be well informed)"
+        ],
+        "examples": [
+          "Ich habe mich beim Amt informiert. (I got information at the office.)",
+          "Sind Sie über die neuen Regeln informiert? (Are you informed about the new rules?)"
+        ]
+      },
+      "sourceOrder": 53
+    },
+    {
+      "id": "b1-phrase-1777661191185",
+      "question": "sich interessieren",
+      "answer": [
+        "to be interested"
+      ],
+      "meaning": "to be interested",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Interesse (Neuter, Pl.: die Interessen) - interest"
+        ],
+        "collocations": [
+          "sich interessieren für + Akkusativ (to be interested in)",
+          "Interesse zeigen an + Dativ (to show interest in)"
+        ],
+        "examples": [
+          "Ich interessiere mich sehr für Kunst. (I am very interested in art.)",
+          "Das hat mein Interesse geweckt. (That aroused my interest.)"
+        ]
+      },
+      "sourceOrder": 54
+    },
+    {
+      "id": "b1-phrase-1777661191186",
+      "question": "investieren",
+      "answer": [
+        "to invest"
+      ],
+      "meaning": "to invest",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Investition (Feminine, Pl.: die Investitionen) - investment"
+        ],
+        "collocations": [
+          "investieren in + Akkusativ (to invest in)",
+          "Geld investieren (to invest money)"
+        ],
+        "examples": [
+          "Wir haben in Aktien investiert. (We invested in stocks.)",
+          "Die Investition war sehr lukrativ. (The investment was very lucrative.)"
+        ]
+      },
+      "sourceOrder": 55
+    },
+    {
+      "id": "b1-phrase-1777661191187",
+      "question": "kämpfen",
+      "answer": [
+        "to fight",
+        "to struggle"
+      ],
+      "meaning": "to fight, to struggle",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Kampf (Masculine, Pl.: die Kämpfe) - fight, battle"
+        ],
+        "collocations": [
+          "kämpfen für + Akkusativ / gegen + Akkusativ (to fight for/against)",
+          "einen Kampf führen (to wage a fight)"
+        ],
+        "examples": [
+          "Sie kämpften für ihre Rechte. (They fought for their rights.)",
+          "Der Kampf gegen die Krankheit war schwer. (The fight against the disease was hard.)"
+        ]
+      },
+      "sourceOrder": 56
+    },
+    {
+      "id": "b1-phrase-1777661191188",
+      "question": "sich konzentrieren",
+      "answer": [
+        "to concentrate"
+      ],
+      "meaning": "to concentrate",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Konzentration (Feminine, Pl.: die Konzentrationen) - concentration",
+          "Adjective: konzentriert auf + Akkusativ - concentrated on"
+        ],
+        "collocations": [
+          "sich konzentrieren auf + Akkusativ (to concentrate on)",
+          "die Konzentration verlieren (to lose concentration)"
+        ],
+        "examples": [
+          "Ich kann mich nicht auf meine Arbeit konzentrieren. (I cannot concentrate on my work.)",
+          "Er war sehr konzentriert auf das Spiel. (He was very concentrated on the game.)"
+        ]
+      },
+      "sourceOrder": 57
+    },
+    {
+      "id": "b1-phrase-1777661191189",
+      "question": "sich kümmern",
+      "answer": [
+        "to take care of",
+        "to look after"
+      ],
+      "meaning": "to take care of, to look after",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Kümmerei (Feminine, Pl.: -) - taking care"
+        ],
+        "collocations": [
+          "sich kümmern um + Akkusativ (to take care of)",
+          "sich nicht darum kümmern (not to worry about it)"
+        ],
+        "examples": [
+          "Wer kümmert sich um die Kinder? (Who is taking care of the children?)",
+          "Ich kümmere mich um die Organisation. (I am taking care of the organization.)"
+        ]
+      },
+      "sourceOrder": 58
+    },
+    {
+      "id": "b1-phrase-1777661191190",
+      "question": "lachen",
+      "answer": [
+        "to laugh"
+      ],
+      "meaning": "to laugh",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Lachen (Neuter, Pl.: -) - laughter"
+        ],
+        "collocations": [
+          "lachen über + Akkusativ (to laugh at)",
+          "laut lachen (to laugh loudly)"
+        ],
+        "examples": [
+          "Alle haben über den Witz gelacht. (Everyone laughed at the joke.)",
+          "Das Lachen der Kinder war ansteckend. (The children's laughter was contagious.)"
+        ]
+      },
+      "sourceOrder": 59
+    },
+    {
+      "id": "b1-phrase-1777661191191",
+      "question": "leiden an",
+      "answer": [
+        "to suffer"
+      ],
+      "meaning": "to suffer",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Leiden (Neuter, Pl.: die Leiden) - suffering"
+        ],
+        "collocations": [
+          "leiden an + Dativ / unter + Dativ (to suffer from)",
+          "unter etwas leiden (to suffer under something)"
+        ],
+        "examples": [
+          "Er leidet an Migräne. (He suffers from migraines.)",
+          "Viele Menschen leiden unter Armut. (Many people suffer from poverty.)"
+        ]
+      },
+      "sourceOrder": 60
+    },
+    {
+      "id": "b1-phrase-1777661191192",
+      "question": "liegen an",
+      "answer": [
+        "to lie",
+        "to be located"
+      ],
+      "meaning": "to lie, to be located",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Lage (Feminine, Pl.: die Lagen) - location, situation"
+        ],
+        "collocations": [
+          "liegen an + Dativ (to depend on / be due to)",
+          "etwas liegt daran (it depends on that)"
+        ],
+        "examples": [
+          "Das liegt am Wetter. (That is due to the weather.)",
+          "Der Fehler lag an mir. (The mistake was my fault.)"
+        ]
+      },
+      "sourceOrder": 61
+    },
+    {
+      "id": "b1-phrase-1777661191193",
+      "question": "nachdenken über",
+      "answer": [
+        "to think about",
+        "to reflect"
+      ],
+      "meaning": "to think about, to reflect",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Nachdenklichkeit (Feminine, Pl.: -) - thoughtfulness"
+        ],
+        "collocations": [
+          "nachdenken über + Akkusativ (to think about)",
+          "sich etwas zu denken geben (to give something some thought)"
+        ],
+        "examples": [
+          "Ich muss darüber nachdenken. (I need to think about that.)",
+          "Er denkt oft über das Leben nach. (He often reflects on life.)"
+        ]
+      },
+      "sourceOrder": 62
+    },
+    {
+      "id": "b1-phrase-1777661191194",
+      "question": "protestieren",
+      "answer": [
+        "to protest"
+      ],
+      "meaning": "to protest",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Protest (Masculine, Pl.: die Proteste) - protest"
+        ],
+        "collocations": [
+          "protestieren gegen + Akkusativ (to protest against)",
+          "Protest erheben (to raise a protest)"
+        ],
+        "examples": [
+          "Die Studenten protestierten gegen die Gebühren. (The students protested against the fees.)",
+          "Der Protest war sehr laut. (The protest was very loud.)"
+        ]
+      },
+      "sourceOrder": 63
+    },
+    {
+      "id": "b1-phrase-1777661191195",
+      "question": "reagieren",
+      "answer": [
+        "to react"
+      ],
+      "meaning": "to react",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Reaktion (Feminine, Pl.: die Reaktionen) - reaction"
+        ],
+        "collocations": [
+          "reagieren auf + Akkusativ (to react to)",
+          "eine positive/negative Reaktion zeigen (to show a positive/negative reaction)"
+        ],
+        "examples": [
+          "Wie hast du auf die Nachricht reagiert? (How did you react to the news?)",
+          "Die Reaktion des Publikums war überraschend. (The audience's reaction was surprising.)"
+        ]
+      },
+      "sourceOrder": 64
+    },
+    {
+      "id": "b1-phrase-1777661191196",
+      "question": "reden",
+      "answer": [
+        "to talk",
+        "to speak"
+      ],
+      "meaning": "to talk, to speak",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Rede (Feminine, Pl.: die Reden) - speech / das Gespräch (Neuter, Pl.: die Gespräche) - conversation"
+        ],
+        "collocations": [
+          "reden über + Akkusativ / mit + Dativ / von + Dativ (to talk about/with/about)",
+          "eine Rede halten (to give a speech)"
+        ],
+        "examples": [
+          "Wir haben lange miteinander geredet. (We talked for a long time.)",
+          "Er hielt eine inspirierende Rede. (He gave an inspiring speech.)"
+        ]
+      },
+      "sourceOrder": 65
+    },
+    {
+      "id": "b1-phrase-1777661191197",
+      "question": "schmecken",
+      "answer": [
+        "to taste"
+      ],
+      "meaning": "to taste",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Geschmack (Masculine, Pl.: die Geschmäcker) - taste, flavor"
+        ],
+        "collocations": [
+          "schmecken nach + Dativ (to taste like)",
+          "gut/schlecht schmecken (to taste good/bad)"
+        ],
+        "examples": [
+          "Das Essen schmeckt nach Knoblauch. (The food tastes like garlic.)",
+          "Der Kuchen schmeckt sehr gut. (The cake tastes very good.)"
+        ]
+      },
+      "sourceOrder": 66
+    },
+    {
+      "id": "b1-phrase-1777661191198",
+      "question": "siegen",
+      "answer": [
+        "to win",
+        "to triumph"
+      ],
+      "meaning": "to win, to triumph",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Sieg (Masculin, Pl.: die Siege) - victory, win"
+        ],
+        "collocations": [
+          "siegen über + Akkusativ (to defeat)",
+          "einen Sieg erringen (to achieve a victory)"
+        ],
+        "examples": [
+          "Unser Team hat heute gesiegt. (Our team won today.)",
+          "Der Sieg war hart erkämpft. (The victory was hard-fought.)"
+        ]
+      },
+      "sourceOrder": 67
+    },
+    {
+      "id": "b1-phrase-1777661191199",
+      "question": "sorgen für",
+      "answer": [
+        "to care for",
+        "to provide"
+      ],
+      "meaning": "to care for, to provide",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Sorge (Feminine, Pl.: die Sorgen) - worry / das Sorgerecht (Neuter, Pl.: -) - custody"
+        ],
+        "collocations": [
+          "sorgen für + Akkusativ (to take care of / provide for)",
+          "sich Sorgen machen um + Akkusativ (to worry about)"
+        ],
+        "examples": [
+          "Er sorgt gut für seine Familie. (He takes good care of his family.)",
+          "Wir müssen für die Zukunft sorgen. (We must provide for the future.)"
+        ]
+      },
+      "sourceOrder": 68
+    },
+    {
+      "id": "b1-phrase-1777661191200",
+      "question": "sich sorgen",
+      "answer": [
+        "to worry"
+      ],
+      "meaning": "to worry",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Sorge (Feminine, Pl.: die Sorgen) - worry, concern",
+          "Adjective: besorgt um + Akkusativ - worried about"
+        ],
+        "collocations": [
+          "sich sorgen um + Akkusativ (to worry about)",
+          "keine Sorgen haben (to have no worries)"
+        ],
+        "examples": [
+          "Ich mache mir Sorgen um dich. (I am worried about you.)",
+          "Sie war sehr besorgt um ihre Gesundheit. (She was very worried about her health.)"
+        ]
+      },
+      "sourceOrder": 69
+    },
+    {
+      "id": "b1-phrase-1777661191201",
+      "question": "sich spezialisieren",
+      "answer": [
+        "to specialize"
+      ],
+      "meaning": "to specialize",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Spezialisierung (Feminine, Pl.: die Spezialisierungen) - specialization",
+          "Adjective: spezialisiert auf + Akkusativ - specialized in"
+        ],
+        "collocations": [
+          "sich spezialisieren auf + Akkusativ (to specialize in)",
+          "eine Spezialisierung wählen (to choose a specialization)"
+        ],
+        "examples": [
+          "Er hat sich auf Medizin spezialisiert. (He specialized in medicine.)",
+          "Die Firma ist auf Software spezialisiert. (The company specializes in software.)"
+        ]
+      },
+      "sourceOrder": 70
+    },
+    {
+      "id": "b1-phrase-1777661191202",
+      "question": "sprechen",
+      "answer": [
+        "to speak",
+        "to talk"
+      ],
+      "meaning": "to speak, to talk",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Gespräch (Neuter, Pl.: die Gespräche) - conversation / die Sprache (Feminine, Pl.: die Sprachen) - language"
+        ],
+        "collocations": [
+          "sprechen über + Akkusativ / mit + Dativ / von + Dativ (to speak about/with/about)",
+          "eine Sprache sprechen (to speak a language)"
+        ],
+        "examples": [
+          "Können wir kurz sprechen? (Can we talk briefly?)",
+          "Er spricht drei Sprachen fließend. (He speaks three languages fluently.)"
+        ]
+      },
+      "sourceOrder": 71
+    },
+    {
+      "id": "b1-phrase-1777661191203",
+      "question": "stehen für",
+      "answer": [
+        "to stand"
+      ],
+      "meaning": "to stand",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Stand (Masculine, Pl.: die Stände) - stand, position"
+        ],
+        "collocations": [
+          "stehen für + Akkusativ (to stand for / represent)",
+          "auf etwas stehen (to like something)"
+        ],
+        "examples": [
+          "Diese Farbe steht für Hoffnung. (This color stands for hope.)",
+          "Ich stehe auf italienisches Essen. (I like Italian food.)"
+        ]
+      },
+      "sourceOrder": 72
+    },
+    {
+      "id": "b1-phrase-1777661191204",
+      "question": "(sich) streiten",
+      "answer": [
+        "to argue",
+        "to quarrel"
+      ],
+      "meaning": "to argue, to quarrel",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Streit (Masculine, Pl.: die Streitereien) - argument, quarrel"
+        ],
+        "collocations": [
+          "sich streiten über + Akkusativ / um + Akkusativ / mit + Dativ (to argue about/over/with)",
+          "einen Streit vermeiden (to avoid an argument)"
+        ],
+        "examples": [
+          "Die Kinder haben sich wieder gestritten. (The children argued again.)",
+          "Wir sollten nicht darüber streiten. (We shouldn't argue about that.)"
+        ]
+      },
+      "sourceOrder": 73
+    },
+    {
+      "id": "b1-phrase-1777661191205",
+      "question": "suchen",
+      "answer": [
+        "to search",
+        "to look for"
+      ],
+      "meaning": "to search, to look for",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Suche (Feminine, Pl.: -) - search"
+        ],
+        "collocations": [
+          "suchen nach + Dativ (to search for)",
+          "auf der Suche sein nach + Dativ (to be in search of)"
+        ],
+        "examples": [
+          "Ich suche meine Schlüssel. (I am looking for my keys.)",
+          "Er ist auf der Suche nach einer neuen Wohnung. (He is searching for a new apartment.)"
+        ]
+      },
+      "sourceOrder": 74
+    },
+    {
+      "id": "b1-phrase-1777661191206",
+      "question": "teilnehmen",
+      "answer": [
+        "to participate",
+        "to take part"
+      ],
+      "meaning": "to participate, to take part",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Teilnahme (Feminine, Pl.: -) - participation"
+        ],
+        "collocations": [
+          "teilnehmen an + Dativ (to participate in)",
+          "aktiv teilnehmen (to actively participate)"
+        ],
+        "examples": [
+          "Ich nehme am Kurs teil. (I am participating in the course.)",
+          "Seine Teilnahme war sehr wertvoll. (His participation was very valuable.)"
+        ]
+      },
+      "sourceOrder": 75
+    },
+    {
+      "id": "b1-phrase-1777661191207",
+      "question": "tendieren",
+      "answer": [
+        "to tend",
+        "to incline"
+      ],
+      "meaning": "to tend, to incline",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Tendenz (Feminine, Pl.: die Tendenzen) - tendency"
+        ],
+        "collocations": [
+          "tendieren zu + Dativ (to tend towards)",
+          "eine positive/negative Tendenz zeigen (to show a positive/negative trend)"
+        ],
+        "examples": [
+          "Die Preise tendieren nach oben. (Prices are tending upwards.)",
+          "Es gibt eine Tendenz zur Digitalisierung. (There is a tendency towards digitalization.)"
+        ]
+      },
+      "sourceOrder": 76
+    },
+    {
+      "id": "b1-phrase-1777661191208",
+      "question": "sich treffen",
+      "answer": [
+        "to meet"
+      ],
+      "meaning": "to meet",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Treffen (Neuter, Pl.: die Treffen) - meeting"
+        ],
+        "collocations": [
+          "sich treffen mit + Dativ (to meet with)",
+          "ein Treffen vereinbaren (to arrange a meeting)"
+        ],
+        "examples": [
+          "Wir haben uns gestern getroffen. (We met yesterday.)",
+          "Das nächste Treffen ist am Freitag. (The next meeting is on Friday.)"
+        ]
+      },
+      "sourceOrder": 77
+    },
+    {
+      "id": "b1-phrase-1777661191209",
+      "question": "sich trennen",
+      "answer": [
+        "to separate",
+        "to part"
+      ],
+      "meaning": "to separate, to part",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Trennung (Feminine, Pl.: die Trennungen) - separation",
+          "Adjective: getrennt von + Dativ - separated from"
+        ],
+        "collocations": [
+          "sich trennen von + Dativ (to separate from)",
+          "eine Trennung verkünden (to announce a separation)"
+        ],
+        "examples": [
+          "Sie haben sich vor einem Jahr getrennt. (They separated one year ago.)",
+          "Die Kinder sind jetzt getrennt von ihren Eltern. (The children are now separated from their parents.)"
+        ]
+      },
+      "sourceOrder": 78
+    },
+    {
+      "id": "b1-phrase-1777661191210",
+      "question": "(sich) überzeugen",
+      "answer": [
+        "to convince",
+        "to assure oneself"
+      ],
+      "meaning": "to convince, to assure oneself",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Überzeugung (Feminine, Pl.: die Überzeugungen) - conviction",
+          "Adjective: überzeugt von + Dativ - convinced of"
+        ],
+        "collocations": [
+          "jemanden überzeugen (to convince someone)",
+          "sich überzeugen von + Dativ (to assure oneself of)"
+        ],
+        "examples": [
+          "Er konnte mich davon überzeugen. (He could convince me of that.)",
+          "Ich bin überzeugt von seiner Fähigkeit. (I am convinced of his ability.)"
+        ]
+      },
+      "sourceOrder": 79
+    },
+    {
+      "id": "b1-phrase-1777661191211",
+      "question": "sich unterhalten",
+      "answer": [
+        "to converse",
+        "to entertain oneself"
+      ],
+      "meaning": "to converse, to entertain oneself",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Unterhaltung (Feminine, Pl.: die Unterhaltungen) - conversation"
+        ],
+        "collocations": [
+          "sich unterhalten über + Akkusativ / mit + Dativ (to converse about/with)",
+          "eine interessante Unterhaltung führen (to have an interesting conversation)"
+        ],
+        "examples": [
+          "Wir haben uns lange unterhalten. (We conversed for a long time.)",
+          "Die Unterhaltung war sehr angenehm. (The conversation was very pleasant.)"
+        ]
+      },
+      "sourceOrder": 80
+    },
+    {
+      "id": "b1-phrase-1777661191212",
+      "question": "sich unterscheiden",
+      "answer": [
+        "to differ",
+        "to distinguish"
+      ],
+      "meaning": "to differ, to distinguish",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Unterscheidung (Feminine, Pl.: die Unterscheidungen) - distinction",
+          "Adjective: unterscheidbar nach + Dativ / von + Dativ - distinguishable by/from"
+        ],
+        "collocations": [
+          "sich unterscheiden von + Dativ (to differ from)",
+          "eine Unterscheidung treffen (to make a distinction)"
+        ],
+        "examples": [
+          "Diese beiden Wörter unterscheiden sich nur leicht. (These two words differ only slightly.)",
+          "Man kann sie nach Farbe unterscheiden. (One can distinguish them by color.)"
+        ]
+      },
+      "sourceOrder": 81
+    },
+    {
+      "id": "b1-phrase-1777661191213",
+      "question": "sich verabreden",
+      "answer": [
+        "to make an appointment",
+        "to arrange to meet"
+      ],
+      "meaning": "to make an appointment, to arrange to meet",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Verabredung (Feminine, Pl.: die Verabredungen) - appointment",
+          "Adjective: verabredet mit + Dativ - arranged with"
+        ],
+        "collocations": [
+          "sich verabreden mit + Dativ (to arrange to meet with)",
+          "eine Verabredung treffen (to make an arrangement)"
+        ],
+        "examples": [
+          "Wir haben uns zum Kaffee verabredet. (We arranged to meet for coffee.)",
+          "Unsere Verabredung war um 8 Uhr. (Our appointment was at 8 o'clock.)"
+        ]
+      },
+      "sourceOrder": 82
+    },
+    {
+      "id": "b1-phrase-1777661191214",
+      "question": "sich verabschieden",
+      "answer": [
+        "to say goodbye"
+      ],
+      "meaning": "to say goodbye",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Verabschiedung (Feminine, Pl.: die Verabschiedungen) - farewell"
+        ],
+        "collocations": [
+          "sich verabschieden von + Dativ (to say goodbye to)",
+          "jemandem auf Wiedersehen sagen (to say goodbye to someone)"
+        ],
+        "examples": [
+          "Ich muss mich jetzt verabschieden. (I must say goodbye now.)",
+          "Die Verabschiedung war sehr emotional. (The farewell was very emotional.)"
+        ]
+      },
+      "sourceOrder": 83
+    },
+    {
+      "id": "b1-phrase-1777661191215",
+      "question": "verbinden",
+      "answer": [
+        "to connect",
+        "to combine"
+      ],
+      "meaning": "to connect, to combine",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Verbindung (Feminine, Pl.: die Verbindungen) - connection",
+          "Adjective: verbunden mit + Dativ - connected with"
+        ],
+        "collocations": [
+          "etwas verbinden mit + Dativ (to connect something with)",
+          "eine Verbindung herstellen (to establish a connection)"
+        ],
+        "examples": [
+          "Die Brücke verbindet die beiden Städte. (The bridge connects the two cities.)",
+          "Er ist eng mit der Familie verbunden. (He is closely connected to the family.)"
+        ]
+      },
+      "sourceOrder": 84
+    },
+    {
+      "id": "b1-phrase-1777661191216",
+      "question": "vergleichen",
+      "answer": [
+        "to compare"
+      ],
+      "meaning": "to compare",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Vergleich (Masculine, Pl.: die Vergleiche) - comparison",
+          "Adjective: vergleichbar mit + Dativ - comparable with"
+        ],
+        "collocations": [
+          "etwas vergleichen mit + Dativ (to compare something with)",
+          "einen Vergleich anstellen (to make a comparison)"
+        ],
+        "examples": [
+          "Kannst du die beiden Texte vergleichen? (Can you compare the two texts?)",
+          "Das ist nicht mit dem anderen vergleichbar. (That is not comparable to the other.)"
+        ]
+      },
+      "sourceOrder": 85
+    },
+    {
+      "id": "b1-phrase-1777661191217",
+      "question": "sich verlassen",
+      "answer": [
+        "to rely on",
+        "to depend on"
+      ],
+      "meaning": "to rely on, to depend on",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Vertrauen (Neuter, Pl.: -) - trust"
+        ],
+        "collocations": [
+          "sich verlassen auf + Akkusativ (to rely on)",
+          "jemandem vertrauen können (to be able to trust someone)"
+        ],
+        "examples": [
+          "Du kannst dich auf mich verlassen. (You can rely on me.)",
+          "Er verlässt sich zu sehr auf andere. (He relies too much on others.)"
+        ]
+      },
+      "sourceOrder": 86
+    },
+    {
+      "id": "b1-phrase-1777661191218",
+      "question": "sich verlieben",
+      "answer": [
+        "to fall in love"
+      ],
+      "meaning": "to fall in love",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Verliebtheit (Feminine, Pl.: -) - being in love",
+          "Adjective: verliebt in + Akkusativ - in love with"
+        ],
+        "collocations": [
+          "sich verlieben in + Akkusativ (to fall in love with)",
+          "tief verliebt sein (to be deeply in love)"
+        ],
+        "examples": [
+          "Er hat sich sofort in sie verliebt. (He fell in love with her immediately.)",
+          "Ihre Verliebtheit war offensichtlich. (Their being in love was obvious.)"
+        ]
+      },
+      "sourceOrder": 87
+    },
+    {
+      "id": "b1-phrase-1777661191219",
+      "question": "verstehen",
+      "answer": [
+        "to understand"
+      ],
+      "meaning": "to understand",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Verständnis (Neuter, Pl.: -) - understanding"
+        ],
+        "collocations": [
+          "etwas verstehen von + Dativ (to understand something)",
+          "jemanden verstehen können (to be able to understand someone)"
+        ],
+        "examples": [
+          "Ich verstehe dich nicht. (I don't understand you.)",
+          "Das ist schwer zu verstehen. (That is hard to understand.)"
+        ]
+      },
+      "sourceOrder": 88
+    },
+    {
+      "id": "b1-phrase-1777661191220",
+      "question": "sich verstehen mit",
+      "answer": [
+        "to get along with"
+      ],
+      "meaning": "to get along with",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Verständnis (Neuter, Pl.: -) - understanding"
+        ],
+        "collocations": [
+          "sich verstehen mit + Dativ (to get along with)",
+          "gut miteinander auskommen (to get along well)"
+        ],
+        "examples": [
+          "Wir verstehen uns sehr gut. (We get along very well.)",
+          "Die Kinder verstehen sich nicht miteinander. (The children don't get along with each other.)"
+        ]
+      },
+      "sourceOrder": 89
+    },
+    {
+      "id": "b1-phrase-1777661191221",
+      "question": "vertrauen",
+      "answer": [
+        "to trust"
+      ],
+      "meaning": "to trust",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Vertrauen (Neuter, Pl.: -) - trust"
+        ],
+        "collocations": [
+          "vertrauen auf + Akkusativ (to trust in)",
+          "jemandem vertrauen (to trust someone)"
+        ],
+        "examples": [
+          "Ich vertraue dir bedingungslos. (I trust you unconditionally.)",
+          "Das Vertrauen zwischen uns ist stark. (The trust between us is strong.)"
+        ]
+      },
+      "sourceOrder": 90
+    },
+    {
+      "id": "b1-phrase-1777661191222",
+      "question": "verzichten",
+      "answer": [
+        "to do without",
+        "to renounce"
+      ],
+      "meaning": "to do without, to renounce",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Verzicht (Masculine, Pl.: -) - renunciation, giving up"
+        ],
+        "collocations": [
+          "verzichten auf + Akkusativ (to do without / give up)",
+          "freiwillig verzichten (to voluntarily give up)"
+        ],
+        "examples": [
+          "Ich verzichte heute auf Kaffee. (I am doing without coffee today.)",
+          "Sein Verzicht war bewundernswert. (His renunciation was admirable.)"
+        ]
+      },
+      "sourceOrder": 91
+    },
+    {
+      "id": "b1-phrase-1777661191223",
+      "question": "sich vorbereiten",
+      "answer": [
+        "to prepare oneself"
+      ],
+      "meaning": "to prepare oneself",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Vorbereitung (Feminine, Pl.: die Vorbereitungen) - preparation",
+          "Adjective: vorbereitet auf + Akkusativ - prepared for"
+        ],
+        "collocations": [
+          "sich vorbereiten auf + Akkusativ (to prepare for)",
+          "gut vorbereitet sein (to be well prepared)"
+        ],
+        "examples": [
+          "Ich bereite mich auf die Prüfung vor. (I am preparing for the exam.)",
+          "Wir sind gut auf den Sturm vorbereitet. (We are well prepared for the storm.)"
+        ]
+      },
+      "sourceOrder": 92
+    },
+    {
+      "id": "b1-phrase-1777661191224",
+      "question": "warnen",
+      "answer": [
+        "to warn"
+      ],
+      "meaning": "to warn",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Warnung (Feminine, Pl.: die Warnungen) - warning"
+        ],
+        "collocations": [
+          "jemanden warnen vor + Dativ (to warn someone about)",
+          "eine Warnung aussprechen (to issue a warning)"
+        ],
+        "examples": [
+          "Der Arzt warnte ihn vor dem Rauchen. (The doctor warned him against smoking.)",
+          "Die Warnung kam zu spät. (The warning came too late.)"
+        ]
+      },
+      "sourceOrder": 93
+    },
+    {
+      "id": "b1-phrase-1777661191225",
+      "question": "warten",
+      "answer": [
+        "to wait"
+      ],
+      "meaning": "to wait",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: das Warten (Neuter, Pl.: -) - waiting"
+        ],
+        "collocations": [
+          "warten auf + Akkusativ (to wait for)",
+          "geduldig warten (to wait patiently)"
+        ],
+        "examples": [
+          "Ich warte auf den Bus. (I am waiting for the bus.)",
+          "Das Warten war sehr langweilig. (The waiting was very boring.)"
+        ]
+      },
+      "sourceOrder": 94
+    },
+    {
+      "id": "b1-phrase-1777661191226",
+      "question": "werben",
+      "answer": [
+        "to advertise",
+        "to recruit"
+      ],
+      "meaning": "to advertise, to recruit",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Werbung (Feminine, Pl.: -) - advertising"
+        ],
+        "collocations": [
+          "werben für + Akkusativ (to advertise for)",
+          "um jemanden werben (to court someone / recruit someone)"
+        ],
+        "examples": [
+          "Die Firma wirbt für neue Mitarbeiter. (The company is advertising for new employees.)",
+          "Seine Werbung war sehr kreativ. (His advertising was very creative.)"
+        ]
+      },
+      "sourceOrder": 95
+    },
+    {
+      "id": "b1-phrase-1777661191227",
+      "question": "wirken",
+      "answer": [
+        "to work",
+        "to have an effect"
+      ],
+      "meaning": "to work, to have an effect",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Wirkung (Feminine, Pl.: die Wirkungen) - effect, impact"
+        ],
+        "collocations": [
+          "wirken auf + Akkusativ (to affect / have an effect on)",
+          "eine positive/negative Wirkung haben (to have a positive/negative effect)"
+        ],
+        "examples": [
+          "Das Medikament wirkt sofort. (The medicine works immediately.)",
+          "Die Werbung hatte eine starke Wirkung. (The advertising had a strong effect.)"
+        ]
+      },
+      "sourceOrder": 96
+    },
+    {
+      "id": "b1-phrase-1777661191228",
+      "question": "sich wundern",
+      "answer": [
+        "to be surprised",
+        "to wonder"
+      ],
+      "meaning": "to be surprised, to wonder",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Verwunderung (Feminine, Pl.: -) - surprise",
+          "Adjective: verwundert über + Akkusativ - surprised about"
+        ],
+        "collocations": [
+          "sich wundern über + Akkusativ (to be surprised about)",
+          "sich darüber wundern (to wonder about that)"
+        ],
+        "examples": [
+          "Ich wundere mich über sein Verhalten. (I am surprised by his behavior.)",
+          "Seine Verwunderung war groß. (His surprise was great.)"
+        ]
+      },
+      "sourceOrder": 97
+    },
+    {
+      "id": "b1-phrase-1777661191229",
+      "question": "zählen zu",
+      "answer": [
+        "to count",
+        "to belong"
+      ],
+      "meaning": "to count, to belong",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: die Zahl (Feminine, Pl.: die Zahlen) - number"
+        ],
+        "collocations": [
+          "zählen zu + Dativ (to count among / belong to)",
+          "etwas zählen (to count something)"
+        ],
+        "examples": [
+          "Er zählt zu den besten Musikern. (He counts among the best musicians.)",
+          "Das zählt als Erfahrung. (That counts as experience.)"
+        ]
+      },
+      "sourceOrder": 98
+    },
+    {
+      "id": "b1-phrase-1777661191230",
+      "question": "zweifeln",
+      "answer": [
+        "to doubt"
+      ],
+      "meaning": "to doubt",
+      "b1PhraseDeck": true,
+      "b1PhraseDetails": {
+        "relatedForms": [
+          "Noun: der Zweifel (Masculine, Pl.: die Zweifel) - doubt",
+          "Adjective: verzweifelt an + Dativ - desperate about / doubtful of"
+        ],
+        "collocations": [
+          "zweifeln an + Dativ (to doubt)",
+          "keine Zweifel haben (to have no doubts)"
+        ],
+        "examples": [
+          "Ich zweifle an seiner Ehrlichkeit. (I doubt his honesty.)",
+          "Er hatte viele Zweifel vor der Entscheidung. (He had many doubts before the decision.)"
+        ]
+      },
+      "sourceOrder": 99
+    }
+  ]
+}

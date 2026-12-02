@@ -8,6 +8,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const questionEl = document.getElementById('question');
     const answerInputEl = document.getElementById('answer-input');
     const feedbackEl = document.getElementById('feedback');
+    const b1PhraseDetailsEl = document.getElementById('b1-phrase-details');
+    const b1PhraseContentEl = document.getElementById('b1-phrase-content');
+    const b1PhraseNextEl = document.getElementById('b1-phrase-next');
     const deckSelectorEl = document.getElementById('deck-selector');
     const importCustomDeckBtnEl = document.getElementById('import-custom-deck-btn');
     const importCustomDeckInputEl = document.getElementById('import-custom-deck-input');
@@ -647,6 +650,7 @@ document.addEventListener('DOMContentLoaded', () => {
             || !window.matchMedia('(max-width: 700px), (pointer: coarse)').matches
             || !quizState.isShowingAnswer
             || !quizState.currentCard
+            || quizState.currentCard.b1PhraseDeck
             || quizState.modalVerbTableEnabled
         ) {
             return;
@@ -1168,6 +1172,34 @@ document.addEventListener('DOMContentLoaded', () => {
         germanExampleEl.style.display = 'block';
     }
 
+    function renderB1PhraseDetails(card) {
+        const isB1Phrase = Boolean(card?.b1PhraseDeck);
+        document.body.classList.toggle('b1-phrases-active', isB1Phrase);
+        document.body.classList.toggle('b1-phrases-answer', isB1Phrase && quizState.isShowingAnswer);
+        b1PhraseDetailsEl.hidden = !isB1Phrase || !quizState.isShowingAnswer;
+        b1PhraseContentEl.replaceChildren();
+        if (b1PhraseDetailsEl.hidden) return;
+
+        for (const [heading, items] of [
+            ['Word family', card.b1PhraseDetails?.relatedForms],
+            ['Collocations', card.b1PhraseDetails?.collocations],
+            ['Examples', card.b1PhraseDetails?.examples],
+        ]) {
+            if (!Array.isArray(items) || items.length === 0) continue;
+            const section = document.createElement('section');
+            const title = document.createElement('h3');
+            title.textContent = heading;
+            const list = document.createElement('ul');
+            items.forEach(item => {
+                const listItem = document.createElement('li');
+                listItem.textContent = item;
+                list.appendChild(listItem);
+            });
+            section.append(title, list);
+            b1PhraseContentEl.appendChild(section);
+        }
+    }
+
     function renderSceneMedia(card) {
         if (!isDarkDeckCard(card) || !card.sceneImageUrl) {
             sceneMediaEl.hidden = true;
@@ -1214,6 +1246,7 @@ document.addEventListener('DOMContentLoaded', () => {
         updateAudioButtons(card);
         renderGermanExample(card);
         renderSceneMedia(card);
+        renderB1PhraseDetails(card);
 
         if (autoplayOnDisplay && quizState.autoplayAudioEnabled && (card.sentenceDeckType === 'read' || card.darkDeckType === 'understand')) {
             playCurrentSentenceAudio();
@@ -1234,6 +1267,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function renderNoActiveQuestion() {
         updateAudioButtons(null);
+        renderB1PhraseDetails(null);
         updateAnswerInputPlaceholder();
         questionEl.classList.remove('reverse-prompt');
         questionEl.classList.remove('pareto-prompt');
@@ -2104,6 +2138,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function getFeedbackMeaning(card, isCorrect) {
+        if (card?.b1PhraseDeck) {
+            return isCorrect ? card.meaning || '' : '';
+        }
+
         if (isConnectorDeckCard(card)) {
             return isCorrect || isReverseWordModeActive() ? card.meaning || '' : '';
         }
@@ -2156,6 +2194,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         
         feedbackEl.classList.add('visible');
+        renderB1PhraseDetails(quizState.currentCard);
         updateLearnedProgress(quizState.currentCard, isCorrect);
         quizState.questionsAnswered++;
         updateStats(isCorrect && !quizState.currentCardHasBeenGivenUp);
@@ -3084,7 +3123,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 deckSelectorEl.appendChild(groupEl);
             };
 
-            appendDeckOptions(builtInDecksWithCounts, 'Built-in');
+            appendDeckOptions(builtInDecksWithCounts.filter(deck => !deck.group), 'Built-in');
+            appendDeckOptions(builtInDecksWithCounts.filter(deck => deck.group === 'B1 phrases'), 'B1 phrases');
             appendDeckOptions(customDeckEntries, 'Custom');
 
             if (quizState.decks.some((deck) => deck.fileName === selectedDeckValue)) {
@@ -3407,6 +3447,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         
         deckSelectorEl.addEventListener('change', handleQuizStart);
+        b1PhraseNextEl.addEventListener('click', nextQuestion);
         importCustomDeckBtnEl.addEventListener('click', () => importCustomDeckInputEl.click());
         importCustomDeckInputEl.addEventListener('change', (e) => {
             const file = e.target.files?.[0];
